@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthony Owoicho Porfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <div class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">DEV<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content reveal">
+                <span class="badge">Available for hire</span>
+                <h1>Hi, I'm <span class="highlight">Anthony Owoicho</span></h1>
+                <h2 class="typewriter">I build <span id="type-text"></span></h2>
+                <p>Specializing in high-performance full-stack applications with a focus on seamless user experiences and scalable architecture.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#" class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-content reveal">
+                    <span class="badge">My Story</span>
+                    <h2>Engineering Digital <span class="highlight">Solutions</span></h2>
+                    <p>
+                        I am a results-driven Web Developer specializing in building high-performance applications. With a focus on clean code and user-centric design, I help brands transform complex ideas into seamless digital experiences.
+                    </p>
+                    <p>
+                        When I'm not coding, I'm exploring the latest in FinTech or refining my UI/UX skills to stay ahead of the 2026 curve.
+                    </p>
+                    
+                    <div class="contact-shortcuts">
+                        <a href="https://wa.me/2349049007666" class="shortcut-link wa" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <a href="https://linkedin.com/in/anthony-owoicho" class="shortcut-link li" target="_blank">
+                            <i class="fab fa-linkedin-in"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <div class="about-stats reveal">
+                    <div class="stat-card">
+                        <h3>Social Connect</h3>
+                        <div class="social-grid">
+                            <a href="https://instagram.com/stunnabrixton" target="_blank" class="social-item">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://x.com/BRIXTON7z4v" target="_blank" class="social-item">
+                                <i class="fab fa-x-twitter"></i>
+                                <span>Twitter / X</span>
+                            </a>
+                        </div>
+                        <div class="cv-wrapper">
+                            <p>Need a more formal overview?</p>
+                            <a href="#" class="btn btn-outline" style="margin-left: 0; width: 100%; text-align: center;">
+                                Get Full Resume
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="badge">Expertise</span>
+                <h2>Technical <span class="highlight">Stack</span></h2>
+            </div>
+
+            <div class="skills-bento">
+                <div class="skill-card featured reveal">
+                    <i class="fab fa-react main-icon"></i>
+                    <h3>Frontend Development</h3>
+                    <p>Expertise in building reactive UIs using React and modern JavaScript. Focused on performance and modularity.</p>
+                    <div class="skill-tags">
+                        <span>React</span> <span>Vite</span> <span>Tailwind CSS</span> <span>Redux</span>
+                    </div>
+                </div>
+
+                <div class="skill-card featured reveal">
+                    <i class="fab fa-laravel main-icon"></i>
+                    <h3>Backend Engineering</h3>
+                    <p>Deep experience in Laravel framework, designing secure RESTful APIs, and managing complex database architectures.</p>
+                    <div class="skill-tags">
+                        <span>Laravel</span> <span>PHP</span> <span>MySQL</span> <span>PostgreSQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <i class="fas fa-tools"></i>
+                    <h4>Dev Tools</h4>
+                    <div class="mini-bar"><div class="progress" style="width: 95%"></div></div>
+                    <p>Git, Docker, Postman</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <i class="fas fa-paint-brush"></i>
+                    <h4>UI/UX Design</h4>
+                    <div class="mini-bar"><div class="progress" style="width: 85%"></div></div>
+                    <p>Figma, Adobe XD</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Featured Projects</h2>
+                <div class="filter-btns">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="design">FinTech</button>
+                </div>
+            </div>
+
+            <div class="project-grid">
+                <div class="project-card reveal" data-category="web">
+                    <div class="project-img" style="background: linear-gradient(45deg, #1a1a1a, #6c33e0);">
+                        <div class="overlay">
+                            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>NexusTrade Platform</h3>
+                        <p>High-frequency trading interface with real-time data visualization.</p>
+                        <div class="tags">
+                            <span>Vanilla JS</span>
+                            <span>CSS3</span>
+                            <span>WebSockets</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-category="design">
+                    <div class="project-img" style="background: linear-gradient(45deg, #1a1a1a, #00d2ff);">
+                        <div class="overlay">
+                            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Lumina Wallet</h3>
+                        <p>A digital asset management system with biometric security mockups.</p>
+                        <div class="tags">
+                            <span>FinTech</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-box reveal">
+                <h2>Get In Touch</h2>
+                <form id="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" required placeholder=" "></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Anthony Owoicho. Built with Pure CSS & JS.</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/anthony-owoicho"><i class="fab fa-linkedin"></i></a>
+                <a href="https://x.com/BRIXTON7z4v"><i class="fab fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
